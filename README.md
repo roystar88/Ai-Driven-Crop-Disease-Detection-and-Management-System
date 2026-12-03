@@ -183,7 +183,7 @@ The **PlantVillage Dataset** is an open-access repository of **54,306 images** o
 ## 👥 Author Information
 *   **Lead Architect:** Sayak Roy
 *   **Contact Email:** sayakroy04@gmail.com
-*   **GitHub Repository:** [Ai-Driven-Crop-Disease-Detection-and-Management-System](https://github.com/SusovanMaisali/Ai-Driven-Crop-Disease-Detection-and-Management-System)
+*   **GitHub Repository:** [Ai-Driven-Crop-Disease-Detection-and-Management-System]
 
 ---
 
